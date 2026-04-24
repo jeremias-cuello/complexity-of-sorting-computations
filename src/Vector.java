@@ -70,6 +70,26 @@ public class Vector {
         return vector;
     }
 
+    public static Vector generateOrdered(int size) {
+        Vector vector = new Vector(size);
+
+        for (int index = 0; index < size; index++) {
+            vector.data[index] = index;
+        }
+
+        return vector;
+    }
+
+    public static Vector generateReverseOrdered(int size) {
+        Vector vector = new Vector(size);
+
+        for (int index = 0; index < size; index++) {
+            vector.data[index] = size - index;
+        }
+
+        return vector;
+    }
+
     public void print() {
         for (int index = 0; index < this.data.length; index++) {
             System.out.print(this.data[index] + " ");

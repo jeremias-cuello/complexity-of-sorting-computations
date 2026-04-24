@@ -4,6 +4,8 @@ public class App {
         Vector vector = new Vector(8);
         vector.data = new int[]{8, 7, 6, 5, 4, 3, 2, 1};
 
+        System.out.println("Tiempo de ejecucion de SELECTION random: " + String.format("%9.2f", (double) 7.3265));
+
         // System.out.println("Original:");
         // vector.print();
 
